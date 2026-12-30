@@ -1,0 +1,430 @@
+{
+ "rutas": [
+  {
+   "id": 0,
+   "nombre": "Baza → Úbeda (A-315 · JA-7201 · A-322 · A-401)",
+   "longitud_km": 112.314,
+   "tramos": [
+    {
+     "km_ini": 0.0,
+     "km_fin": 10.576,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 10.576,
+     "km_fin": 10.946,
+     "limite": 50,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 10.946,
+     "km_fin": 28.254,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 28.254,
+     "km_fin": 28.882,
+     "limite": 50,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 28.882,
+     "km_fin": 59.996,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 59.996,
+     "km_fin": 60.542,
+     "limite": 50,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 60.542,
+     "km_fin": 65.586,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 65.586,
+     "km_fin": 67.218,
+     "limite": 50,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 67.218,
+     "km_fin": 79.368,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 79.368,
+     "km_fin": 80.964,
+     "limite": 60,
+     "sentido": "ambos",
+     "fuente": "osm",
+     "osm_way": 1355497417
+    },
+    {
+     "km_ini": 80.964,
+     "km_fin": 91.31,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 91.31,
+     "km_fin": 91.826,
+     "limite": 50,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 91.826,
+     "km_fin": 92.33,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 92.33,
+     "km_fin": 92.744,
+     "limite": 60,
+     "sentido": "ambos",
+     "fuente": "osm",
+     "osm_way": 1218948824
+    },
+    {
+     "km_ini": 92.744,
+     "km_fin": 92.814,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1218948825
+    },
+    {
+     "km_ini": 92.744,
+     "km_fin": 92.814,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 92.814,
+     "km_fin": 95.84,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 95.84,
+     "km_fin": 95.9,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1159605623
+    },
+    {
+     "km_ini": 95.84,
+     "km_fin": 96.094,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 95.9,
+     "km_fin": 96.094,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1159605624
+    },
+    {
+     "km_ini": 96.094,
+     "km_fin": 100.1,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 100.1,
+     "km_fin": 100.428,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 295417768
+    },
+    {
+     "km_ini": 100.1,
+     "km_fin": 100.538,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 100.428,
+     "km_fin": 100.538,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1159605626
+    },
+    {
+     "km_ini": 100.538,
+     "km_fin": 102.038,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 102.038,
+     "km_fin": 102.098,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1160023888
+    },
+    {
+     "km_ini": 102.038,
+     "km_fin": 102.33,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 102.098,
+     "km_fin": 102.33,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1548176434
+    },
+    {
+     "km_ini": 102.33,
+     "km_fin": 103.624,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 103.624,
+     "km_fin": 103.69,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1160023891
+    },
+    {
+     "km_ini": 103.624,
+     "km_fin": 103.94,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 103.69,
+     "km_fin": 103.94,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 421573485
+    },
+    {
+     "km_ini": 103.94,
+     "km_fin": 104.838,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 104.838,
+     "km_fin": 104.944,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1160023892
+    },
+    {
+     "km_ini": 104.838,
+     "km_fin": 104.944,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 104.944,
+     "km_fin": 104.992,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 104.992,
+     "km_fin": 105.436,
+     "limite": 90,
+     "sentido": "ida",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 104.992,
+     "km_fin": 105.346,
+     "limite": 60,
+     "sentido": "vuelta",
+     "fuente": "osm",
+     "osm_way": 1067137514
+    },
+    {
+     "km_ini": 105.346,
+     "km_fin": 105.436,
+     "limite": 80,
+     "sentido": "vuelta",
+     "fuente": "osm",
+     "osm_way": 1067137513
+    },
+    {
+     "km_ini": 105.436,
+     "km_fin": 108.662,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 108.662,
+     "km_fin": 108.768,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1160023894
+    },
+    {
+     "km_ini": 108.662,
+     "km_fin": 108.898,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 108.768,
+     "km_fin": 108.898,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 421573475
+    },
+    {
+     "km_ini": 108.898,
+     "km_fin": 111.276,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 111.276,
+     "km_fin": 111.398,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1160023897
+    },
+    {
+     "km_ini": 111.276,
+     "km_fin": 111.548,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 111.398,
+     "km_fin": 111.548,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 74097898
+    },
+    {
+     "km_ini": 111.548,
+     "km_fin": 112.09,
+     "limite": 90,
+     "sentido": "ambos",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 112.09,
+     "km_fin": 112.224,
+     "limite": 80,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1057871540
+    },
+    {
+     "km_ini": 112.09,
+     "km_fin": 112.314,
+     "limite": 90,
+     "sentido": "vuelta",
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 112.224,
+     "km_fin": 112.314,
+     "limite": 60,
+     "sentido": "ida",
+     "fuente": "osm",
+     "osm_way": 1057871539
+    }
+   ],
+   "cobertura_osm_pct": {
+    "ida": 3.8,
+    "vuelta": 2.2
+   },
+   "tramos_pequenos_absorbidos": [
+    {
+     "km_ini": 92.744,
+     "km_fin": 92.76,
+     "limite": 90,
+     "fuente": "por_defecto_legal"
+    },
+    {
+     "km_ini": 99.202,
+     "km_fin": 99.252,
+     "limite": 60,
+     "fuente": "osm"
+    },
+    {
+     "km_ini": 99.202,
+     "km_fin": 99.252,
+     "limite": 60,
+     "fuente": "osm",
+     "sentido": "vuelta"
+    },
+    {
+     "km_ini": 108.768,
+     "km_fin": 108.778,
+     "limite": 60,
+     "fuente": "osm",
+     "sentido": "vuelta"
+    }
+   ]
+  }
+ ],
+ "notas": "Límites reales de OpenStreetMap (maxspeed, maxspeed:forward/backward) emparejados con cada muestra de la ruta (cada 2 m: la vía OSM de la misma ref más cercana a ≤15 m con la misma orientación; en calzadas separadas, la calzada contraria de la misma ref a ≤45 m da el límite de 'vuelta'; en rotondas sin ref, la carretera más cercana). 'ida' = km creciente (Baza → Úbeda). Donde OSM no tiene maxspeed: genérico legal, fuente='por_defecto_legal' (NO es una señal real; el juego lo pinta tenue y con *): 90 km/h en carretera convencional fuera de poblado, 50 dentro de poblado (punto dentro de un polígono landuse=residential de OSM). Tramos de menos de 60 m se absorben en el contiguo (lista en 'tramos_pequenos_absorbidos'). No hay señales de velocidad mapeadas como nodo en la zona. Datos © colaboradores de OpenStreetMap, ODbL.",
+ "proyeccion": "WGS84 → ETRS89 / UTM 30N (EPSG:25830), origen E0=492000, N0=4179000; X_juego = E − 492000, Z_juego = 4179000 − N",
+ "consulta_osm_fecha": "2026-11-23T02:20:33Z",
+ "consulta_osm_url": "https://download.openstreetmap.fr/extracts/europe/spain/andalucia-latest.osm.pbf",
+ "bbox_wgs84": [
+  37.48,
+  -3.41,
+  38.04,
+  -2.76
+ ]
+}

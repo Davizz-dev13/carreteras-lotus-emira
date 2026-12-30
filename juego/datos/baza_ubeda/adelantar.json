@@ -1,0 +1,1518 @@
+{
+ "notas": "Adelantamiento según OpenStreetMap. 'prohibido' = [{km_ini, km_fin, sentido: ambos|ida|vuelta}] (mismo formato que navacerrada), ida = km creciente. Etiquetas overtaking* en el bbox: 4 vías de 18977 highway, así que no hay línea continua real en OSM. Lo que sí hay son carriles: 'carriles' = carriles por sentido (lanes, lanes:forward/backward, y en calzadas separadas lanes de cada calzada) y 'carril_adelantamiento' = tramos de ≥150 m con 2 carriles en un sentido (carriles adicionales reales). 'prohibido' sale de dos reglas: (1) calzadas separadas en OSM (real: no hay carril contrario) y (2) 'supuesto_2+1': en el sentido de 1 carril frente a 2 se supone línea continua (habitual, no mapeado). Fuera de eso decide el juego: visibilidad real, curvas y coches de frente. WGS84 → ETRS89 / UTM 30N (EPSG:25830), origen E0=492000, N0=4179000; X_juego = E − 492000, Z_juego = 4179000 − N. Datos © colaboradores de OpenStreetMap, ODbL.",
+ "consulta_osm_fecha": "2026-11-23T02:20:33Z",
+ "consulta_osm_url": "https://download.openstreetmap.fr/extracts/europe/spain/andalucia-latest.osm.pbf",
+ "vias_highway_en_bbox": 18977,
+ "vias_con_etiqueta_overtaking": 4,
+ "rutas": [
+  {
+   "id": 0,
+   "nombre": "Baza → Úbeda (A-315 · JA-7201 · A-322 · A-401)",
+   "prohibido": [
+    {
+     "km_ini": 8.67,
+     "km_fin": 8.784,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 8.67,
+     "km_fin": 8.784,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 9.008,
+     "km_fin": 9.034,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 9.008,
+     "km_fin": 9.034,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 9.066,
+     "km_fin": 9.098,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 9.066,
+     "km_fin": 9.098,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 10.852,
+     "km_fin": 10.9,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 10.852,
+     "km_fin": 10.9,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 10.946,
+     "km_fin": 11.0,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 10.946,
+     "km_fin": 11.0,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 15.332,
+     "km_fin": 16.144,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 15.332,
+     "km_fin": 16.144,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 17.788,
+     "km_fin": 18.488,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 17.788,
+     "km_fin": 18.488,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 28.79,
+     "km_fin": 28.864,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 28.79,
+     "km_fin": 28.864,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 31.22,
+     "km_fin": 31.394,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 31.22,
+     "km_fin": 31.394,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 37.412,
+     "km_fin": 37.814,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 37.412,
+     "km_fin": 37.814,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 38.868,
+     "km_fin": 38.896,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 38.868,
+     "km_fin": 38.896,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 38.976,
+     "km_fin": 39.004,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 38.976,
+     "km_fin": 39.004,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 39.346,
+     "km_fin": 39.628,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 39.346,
+     "km_fin": 39.628,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 40.502,
+     "km_fin": 40.962,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 40.502,
+     "km_fin": 40.962,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 42.532,
+     "km_fin": 42.93,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 42.532,
+     "km_fin": 42.93,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 44.942,
+     "km_fin": 45.588,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 44.942,
+     "km_fin": 45.588,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 47.304,
+     "km_fin": 47.65,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 47.304,
+     "km_fin": 47.65,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 52.796,
+     "km_fin": 53.31,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 52.796,
+     "km_fin": 53.31,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 60.292,
+     "km_fin": 60.522,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 60.292,
+     "km_fin": 60.522,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 77.074,
+     "km_fin": 77.096,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 77.074,
+     "km_fin": 77.096,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 79.346,
+     "km_fin": 79.368,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 79.346,
+     "km_fin": 79.368,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 93.024,
+     "km_fin": 94.354,
+     "sentido": "ida",
+     "fuente": "supuesto_2+1",
+     "motivo": "el sentido contrario tiene 2 carriles (OSM); se supone línea continua en este lado, como es habitual en los 2+1 (OSM no tiene la marca vial)"
+    },
+    {
+     "km_ini": 99.252,
+     "km_fin": 99.486,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 99.252,
+     "km_fin": 99.486,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 100.538,
+     "km_fin": 100.968,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 100.538,
+     "km_fin": 100.968,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 103.786,
+     "km_fin": 104.158,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 103.786,
+     "km_fin": 104.158,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 108.778,
+     "km_fin": 109.554,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 108.778,
+     "km_fin": 109.554,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 109.554,
+     "km_fin": 111.454,
+     "sentido": "vuelta",
+     "fuente": "supuesto_2+1",
+     "motivo": "el sentido contrario tiene 2 carriles (OSM); se supone línea continua en este lado, como es habitual en los 2+1 (OSM no tiene la marca vial)"
+    },
+    {
+     "km_ini": 111.548,
+     "km_fin": 111.596,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 111.548,
+     "km_fin": 111.596,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 111.646,
+     "km_fin": 111.708,
+     "sentido": "ida",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 111.646,
+     "km_fin": 111.708,
+     "sentido": "vuelta",
+     "fuente": "osm_calzadas_separadas",
+     "motivo": "calzadas separadas en OSM: no hay carril contrario que invadir"
+    },
+    {
+     "km_ini": 111.708,
+     "km_fin": 112.314,
+     "sentido": "vuelta",
+     "fuente": "supuesto_2+1",
+     "motivo": "el sentido contrario tiene 2 carriles (OSM); se supone línea continua en este lado, como es habitual en los 2+1 (OSM no tiene la marca vial)"
+    }
+   ],
+   "carril_adelantamiento": [
+    {
+     "km_ini": 53.142,
+     "km_fin": 53.31,
+     "sentido": "vuelta",
+     "carriles": 2,
+     "longitud_m": 168,
+     "fuente": "osm",
+     "osm_ways": [
+      173828517
+     ]
+    },
+    {
+     "km_ini": 93.024,
+     "km_fin": 94.354,
+     "sentido": "vuelta",
+     "carriles": 2,
+     "longitud_m": 1330,
+     "fuente": "osm",
+     "osm_ways": [
+      985542430,
+      985542431,
+      1218946469
+     ]
+    },
+    {
+     "km_ini": 100.802,
+     "km_fin": 100.968,
+     "sentido": "ida",
+     "carriles": 3,
+     "longitud_m": 166,
+     "fuente": "osm",
+     "osm_ways": [
+      295417767,
+      295417769
+     ]
+    },
+    {
+     "km_ini": 103.786,
+     "km_fin": 104.158,
+     "sentido": "vuelta",
+     "carriles": 3,
+     "longitud_m": 372,
+     "fuente": "osm",
+     "osm_ways": [
+      421573486
+     ]
+    },
+    {
+     "km_ini": 109.554,
+     "km_fin": 111.454,
+     "sentido": "ida",
+     "carriles": 2,
+     "longitud_m": 1900,
+     "fuente": "osm",
+     "osm_ways": [
+      295393139,
+      421573470,
+      1160023896,
+      1160023897
+     ]
+    },
+    {
+     "km_ini": 111.708,
+     "km_fin": 112.314,
+     "sentido": "ida",
+     "carriles": 2,
+     "longitud_m": 608,
+     "fuente": "osm",
+     "osm_ways": [
+      98937421,
+      1057871539,
+      1057871540
+     ]
+    }
+   ],
+   "carriles": [
+    {
+     "km_ini": 0.0,
+     "km_fin": 8.67,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 8.67,
+     "km_fin": 8.784,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 8.784,
+     "km_fin": 9.008,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 9.008,
+     "km_fin": 9.034,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 9.034,
+     "km_fin": 9.066,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 9.066,
+     "km_fin": 9.098,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 9.098,
+     "km_fin": 10.852,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 10.852,
+     "km_fin": 10.9,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 10.9,
+     "km_fin": 10.946,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 10.946,
+     "km_fin": 11.0,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 11.0,
+     "km_fin": 15.332,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 15.332,
+     "km_fin": 15.392,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.392,
+     "km_fin": 15.448,
+     "ida": 1,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.448,
+     "km_fin": 15.536,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.536,
+     "km_fin": 15.682,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.682,
+     "km_fin": 15.742,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.742,
+     "km_fin": 15.794,
+     "ida": 2,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.794,
+     "km_fin": 15.856,
+     "ida": 1,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.856,
+     "km_fin": 15.93,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.93,
+     "km_fin": 15.95,
+     "ida": 2,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.95,
+     "km_fin": 15.972,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 15.972,
+     "km_fin": 16.056,
+     "ida": 1,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 16.056,
+     "km_fin": 16.144,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 16.144,
+     "km_fin": 17.788,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 17.788,
+     "km_fin": 18.488,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 18.488,
+     "km_fin": 28.79,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 28.79,
+     "km_fin": 28.81,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 28.81,
+     "km_fin": 28.834,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 28.834,
+     "km_fin": 28.864,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 28.864,
+     "km_fin": 31.22,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 31.22,
+     "km_fin": 31.394,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 31.394,
+     "km_fin": 37.412,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 37.412,
+     "km_fin": 37.814,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 37.814,
+     "km_fin": 38.868,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 38.868,
+     "km_fin": 38.896,
+     "ida": 2,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 38.896,
+     "km_fin": 38.976,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 38.976,
+     "km_fin": 39.004,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 39.004,
+     "km_fin": 39.346,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 39.346,
+     "km_fin": 39.628,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 39.628,
+     "km_fin": 40.502,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 40.502,
+     "km_fin": 40.962,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 40.962,
+     "km_fin": 42.532,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 42.532,
+     "km_fin": 42.93,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 42.93,
+     "km_fin": 44.942,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 44.942,
+     "km_fin": 45.588,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 45.588,
+     "km_fin": 47.304,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 47.304,
+     "km_fin": 47.65,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 47.65,
+     "km_fin": 52.796,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 52.796,
+     "km_fin": 52.948,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 52.948,
+     "km_fin": 53.058,
+     "ida": 1,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 53.058,
+     "km_fin": 53.142,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 53.142,
+     "km_fin": 53.31,
+     "ida": 1,
+     "vuelta": 2,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 53.31,
+     "km_fin": 60.292,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 60.292,
+     "km_fin": 60.522,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 60.522,
+     "km_fin": 77.074,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 77.074,
+     "km_fin": 77.096,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 77.096,
+     "km_fin": 79.346,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 79.346,
+     "km_fin": 79.368,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 79.368,
+     "km_fin": 93.024,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 93.024,
+     "km_fin": 94.354,
+     "ida": 1,
+     "vuelta": 2,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 94.354,
+     "km_fin": 99.252,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 99.252,
+     "km_fin": 99.486,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 99.486,
+     "km_fin": 100.538,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 100.538,
+     "km_fin": 100.802,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 100.802,
+     "km_fin": 100.968,
+     "ida": 3,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 100.968,
+     "km_fin": 103.786,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 103.786,
+     "km_fin": 104.158,
+     "ida": 1,
+     "vuelta": 3,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 104.158,
+     "km_fin": 108.778,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 108.778,
+     "km_fin": 108.898,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 108.898,
+     "km_fin": 109.028,
+     "ida": 2,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 109.028,
+     "km_fin": 109.554,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 109.554,
+     "km_fin": 111.454,
+     "ida": 2,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 111.454,
+     "km_fin": 111.548,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 111.548,
+     "km_fin": 111.596,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 111.596,
+     "km_fin": 111.646,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    },
+    {
+     "km_ini": 111.646,
+     "km_fin": 111.708,
+     "ida": 1,
+     "vuelta": 1,
+     "calzadas_separadas": true
+    },
+    {
+     "km_ini": 111.708,
+     "km_fin": 112.314,
+     "ida": 2,
+     "vuelta": 1,
+     "calzadas_separadas": false
+    }
+   ],
+   "pct_con_carril_adelantamiento": {
+    "ida": 2.38,
+    "vuelta": 1.66
+   },
+   "distancia_mediana_eje_osm_m": 0.51,
+   "linea_discontinua": [
+    [
+     0.35,
+     0.884
+    ],
+    [
+     1.32,
+     1.494
+    ],
+    [
+     1.664,
+     1.794
+    ],
+    [
+     2.03,
+     2.424
+    ],
+    [
+     2.56,
+     2.854
+    ],
+    [
+     2.9,
+     3.464
+    ],
+    [
+     4.45,
+     4.724
+    ],
+    [
+     4.81,
+     4.97
+    ],
+    [
+     5.274,
+     5.414
+    ],
+    [
+     7.168,
+     7.458
+    ],
+    [
+     8.3,
+     8.654
+    ],
+    [
+     8.79,
+     8.994
+    ],
+    [
+     9.13,
+     9.864
+    ],
+    [
+     9.87,
+     10.264
+    ],
+    [
+     10.286,
+     10.844
+    ],
+    [
+     11.01,
+     12.214
+    ],
+    [
+     12.23,
+     12.844
+    ],
+    [
+     13.04,
+     13.514
+    ],
+    [
+     13.8,
+     14.004
+    ],
+    [
+     14.26,
+     14.392
+    ],
+    [
+     14.42,
+     15.324
+    ],
+    [
+     16.15,
+     16.694
+    ],
+    [
+     16.74,
+     16.89
+    ],
+    [
+     16.91,
+     17.074
+    ],
+    [
+     17.32,
+     17.784
+    ],
+    [
+     18.5,
+     20.004
+    ],
+    [
+     20.06,
+     20.414
+    ],
+    [
+     20.43,
+     20.98
+    ],
+    [
+     21.312,
+     21.614
+    ],
+    [
+     21.72,
+     21.984
+    ],
+    [
+     22.06,
+     22.374
+    ],
+    [
+     22.608,
+     22.774
+    ],
+    [
+     22.85,
+     23.154
+    ],
+    [
+     24.37,
+     24.724
+    ],
+    [
+     24.77,
+     25.754
+    ],
+    [
+     25.93,
+     27.734
+    ],
+    [
+     27.96,
+     28.204
+    ],
+    [
+     28.28,
+     28.514
+    ],
+    [
+     28.59,
+     28.774
+    ],
+    [
+     28.9,
+     29.944
+    ],
+    [
+     30.0,
+     31.204
+    ],
+    [
+     31.41,
+     32.604
+    ],
+    [
+     32.916,
+     33.064
+    ],
+    [
+     33.08,
+     34.104
+    ],
+    [
+     34.12,
+     37.404
+    ],
+    [
+     37.83,
+     38.214
+    ],
+    [
+     38.35,
+     38.854
+    ],
+    [
+     39.02,
+     39.324
+    ],
+    [
+     39.64,
+     40.484
+    ],
+    [
+     40.97,
+     42.524
+    ],
+    [
+     42.94,
+     44.918
+    ],
+    [
+     45.6,
+     46.144
+    ],
+    [
+     46.71,
+     47.094
+    ],
+    [
+     47.67,
+     47.824
+    ],
+    [
+     48.1,
+     48.424
+    ],
+    [
+     48.57,
+     48.764
+    ],
+    [
+     48.96,
+     49.132
+    ],
+    [
+     49.16,
+     49.354
+    ],
+    [
+     49.37,
+     49.714
+    ],
+    [
+     49.86,
+     50.164
+    ],
+    [
+     50.28,
+     50.484
+    ],
+    [
+     51.12,
+     51.464
+    ],
+    [
+     51.73,
+     52.124
+    ],
+    [
+     52.33,
+     52.784
+    ],
+    [
+     53.332,
+     53.464
+    ],
+    [
+     54.52,
+     54.854
+    ],
+    [
+     56.91,
+     57.084
+    ],
+    [
+     57.728,
+     57.854
+    ],
+    [
+     58.16,
+     58.414
+    ],
+    [
+     59.22,
+     59.434
+    ],
+    [
+     60.02,
+     60.274
+    ],
+    [
+     60.554,
+     60.684
+    ],
+    [
+     60.7,
+     61.004
+    ],
+    [
+     61.77,
+     62.024
+    ],
+    [
+     62.29,
+     62.514
+    ],
+    [
+     62.93,
+     63.184
+    ],
+    [
+     63.74,
+     64.614
+    ],
+    [
+     65.05,
+     65.18
+    ],
+    [
+     65.76,
+     66.104
+    ],
+    [
+     66.74,
+     66.914
+    ],
+    [
+     67.0,
+     67.574
+    ],
+    [
+     67.65,
+     67.984
+    ],
+    [
+     68.21,
+     68.534
+    ],
+    [
+     68.62,
+     68.894
+    ],
+    [
+     68.91,
+     69.114
+    ],
+    [
+     70.57,
+     71.104
+    ],
+    [
+     71.55,
+     71.904
+    ],
+    [
+     72.43,
+     72.774
+    ],
+    [
+     72.99,
+     73.214
+    ],
+    [
+     73.29,
+     73.804
+    ],
+    [
+     73.88,
+     74.194
+    ],
+    [
+     74.31,
+     74.624
+    ],
+    [
+     74.7,
+     74.884
+    ],
+    [
+     74.97,
+     75.174
+    ],
+    [
+     75.37,
+     75.654
+    ],
+    [
+     76.12,
+     76.324
+    ],
+    [
+     78.12,
+     78.604
+    ],
+    [
+     79.38,
+     80.074
+    ],
+    [
+     80.57,
+     80.874
+    ],
+    [
+     81.02,
+     81.374
+    ],
+    [
+     82.1,
+     82.304
+    ],
+    [
+     84.32,
+     84.574
+    ],
+    [
+     86.52,
+     86.804
+    ],
+    [
+     86.86,
+     87.234
+    ],
+    [
+     87.26,
+     88.064
+    ],
+    [
+     88.48,
+     90.42
+    ],
+    [
+     90.46,
+     91.354
+    ],
+    [
+     91.83,
+     91.974
+    ],
+    [
+     92.35,
+     96.364
+    ],
+    [
+     96.4,
+     97.814
+    ],
+    [
+     97.83,
+     98.574
+    ],
+    [
+     98.59,
+     99.194
+    ],
+    [
+     99.63,
+     100.524
+    ],
+    [
+     100.986,
+     101.194
+    ],
+    [
+     101.26,
+     102.434
+    ],
+    [
+     102.534,
+     103.774
+    ],
+    [
+     104.16,
+     107.224
+    ],
+    [
+     107.29,
+     108.774
+    ],
+    [
+     109.56,
+     111.476
+    ],
+    [
+     111.71,
+     112.314
+    ]
+   ]
+  }
+ ]
+}

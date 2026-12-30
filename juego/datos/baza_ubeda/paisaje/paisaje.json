@@ -1,0 +1,38 @@
+{
+ "zona": "baza_ubeda",
+ "paso": 100.0,
+ "ni": 1021,
+ "nj": 1061,
+ "x0": -50000.0,
+ "z0": -53000.0,
+ "marco_zona": [
+  -30000.0,
+  -33000.0,
+  32000.0,
+  33000.0
+ ],
+ "marco_lejos": [
+  -50000.0,
+  -53000.0,
+  52000.0,
+  53000.0
+ ],
+ "orto_cerca_px": [
+  3848,
+  4096
+ ],
+ "orto_lejos_px": [
+  1972,
+  2048
+ ],
+ "m_por_px_cerca": 16.11,
+ "m_por_px_lejos": 51.7,
+ "cota_nieve": 1800,
+ "fuentes": {
+  "relieve": "REAL: IGN MDT25 (CNIG, WCS servicios.idee.es Elevacion25830_25) remuestreado a 100 m por el servicio — CC BY 4.0 scne.es",
+  "suelo": "REAL: IGN PNOA máxima actualidad (WMS www.ign.es/wms-inspire/pnoa-ma) — CC BY 4.0 scne.es; ~16.1 m/px en la zona, ~52 m/px en el entorno",
+  "nieve": "SUPUESTO: Aproximación: en pleno invierno la nieve suele quedar por encima de ~1.700-1.900 m en la Sierra de Baza, Sierra de Cazorla y Sierra Mágina; la ruta (327–980 m) casi nunca tiene nieve. No es la nieve de un día concreto.",
+  "detalle_suelo": "SUPUESTO: textura de ruido procedural que solo varía el brillo de cerca (no añade información)",
+  "cielo_niebla": "SUPUESTO: cielo y bruma genéricos de Godot (no es el tiempo real)"
+ }
+}

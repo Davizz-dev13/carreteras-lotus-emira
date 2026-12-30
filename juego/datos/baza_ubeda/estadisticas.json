@@ -1,0 +1,20 @@
+{
+ "Baza → Úbeda (A-315 · JA-7201 · A-322 · A-401)": {
+  "longitud_km": 112.315,
+  "alt_min": 327.0,
+  "alt_max": 980.0,
+  "alt_inicio": 853.2,
+  "alt_fin": 763.0,
+  "desnivel_subida": 1727.4,
+  "desnivel_bajada": 1817.6,
+  "pendiente_max_puntual": 19.0,
+  "pendiente_max_100m": -11.2,
+  "km_pendiente_max_100m": 62.62,
+  "pendiente_max_1km": 8.7,
+  "km_pendiente_max_1km": 56.99,
+  "radio_min_m": 6.0,
+  "curvas_radio_menor_30m": 61,
+  "metros_puente": 1004.0,
+  "metros_tunel": 0.0
+ }
+}
