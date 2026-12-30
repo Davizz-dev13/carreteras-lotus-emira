@@ -1,0 +1,53 @@
+{
+ "_leeme": "Ficha del Lotus Emira First Edition (2022) para el juego. Ver contexto/01_coche_emira.md. Cifras oficiales Lotus + aserciones/ruedas del mod del usuario (asw-lotus-emira-2022.7z). La curva de par es del juego: meseta 430 Nm que hace salir P(6500) ≈ 400 CV; calibrada para 0-100 ≈ 4,2 s y vmax ≈ 290 km/h.",
+ "nombre": "Lotus Emira First Edition",
+ "anio": 2022,
+ "motor": "3.5 L V6 sobrealimentado (Toyota 2GR-FES), central, tracción trasera",
+ "potencia_cv": 400,
+ "potencia_kw": 294,
+ "par_max_nm": 430,
+ "vel_max_kmh": 290,
+ "aceleracion_0_100_s": 4.2,
+ "masa_kg": 1525,
+ "medidas_mm": {"largo": 4412, "ancho": 1989, "alto": 1233, "batalla": 2575},
+ "rueda_radio_m": 0.336,
+ "rueda_ancho_m": 0.235,
+ "llanta_radio_m": 0.254,
+ "lock_director_rad": 0.7854,
+ "rali_rpm": 900,
+ "limitador_rpm": 7200,
+ "corte_cambio_rpm": 6800,
+ "bajada_cambio_rpm": 2200,
+ "marchas": [3.538, 1.913, 1.407, 1.091, 0.831, 0.738],
+ "marcha_atras": -3.831,
+ "relacion_final": 3.777,
+ "curva_par": [
+   [900, 230], [1500, 310], [2000, 370], [2500, 410], [2800, 430],
+   [4000, 432], [5000, 432], [6200, 430], [6500, 428], [7000, 380],
+   [7200, 350], [7300, 0]
+ ],
+ "fisica_juego": {
+   "cda_m2": 0.75,
+   "crr": 0.011,
+   "mu_calzada": 1.2,
+   "mu_fuera": 0.55,
+   "rendimiento": 0.85,
+   "peso_motriz": 0.55,
+   "nota": "CdA y rendimiento calibrados para que vmax ≈ 290 km/h salga solo; μ calibrado para 0-100 ≈ 4,2-4,6 s (neumático deportivo)."
+ },
+ "ojos_conductor": [-0.32, 1.0, -0.07],
+ "colores": [
+   {"nombre": "Seneca Blue", "rgb": "#0a2a6e"},
+   {"nombre": "Hethel Yellow", "rgb": "#c7a518"},
+   {"nombre": "Magma Red", "rgb": "#6e1010"},
+   {"nombre": "Pearl White", "rgb": "#f2f6f8"},
+   {"nombre": "Shadow Grey", "rgb": "#646b71"},
+   {"nombre": "Dark Verdant", "rgb": "#2e4f4b"}
+ ],
+ "nota_colores": "RGB aproximado muestreado de los renders de las skins del mod (tools/skins_ref/).",
+ "fuentes": [
+   "Ficha Lotus Emira First Edition 2022 (lotuscars.com): 400 CV @ 6500, 430 Nm, 0-100 4,2 s, 290 km/h, 4412×1989×1233 mm, batalla 2575 mm",
+   "Mod del usuario asw-lotus-emira-2022.7z: masa 1525 kg (car.ini), aserciones 6+R y final 3.777 (drivetrain.ini), ruedas r=0.336 (tyres.ini), ralí 900 / limitador 7200 (engine.ini), ojos del conductor (car.ini)",
+   "Curva de par del juego: diseño documentado en contexto/01_coche_emira.md"
+ ]
+}

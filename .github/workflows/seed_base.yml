@@ -1,0 +1,26 @@
+name: Seed base Carreteras assets
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Clone public base Carreteras repo and merge non-overwritten assets
+        run: |
+          set -e
+          git clone --depth 1 --branch main https://github.com/Davizz-dev13/carreteras.git /tmp/base_carreteras
+          rm -rf /tmp/base_carreteras/.git /tmp/base_carreteras/.github /tmp/base_carreteras/juego/.godot
+          # Copy only files that do NOT already exist in our Lotus Emira overlay
+          rsync -a --ignore-existing --exclude='.git' --exclude='.github' --exclude='*.uid' --exclude='qm2_*' /tmp/base_carreteras/ ./
+          rm -rf /tmp/base_carreteras
+          git config user.name "Davizz-dev13"
+          git config user.email "Davizz-dev13@users.noreply.github.com"
+          git add -A
+          git status --short | head -30
+          git commit -m "Add complete Carreteras base maps, terrain, traffic, and engine assets"
+          git push origin main
